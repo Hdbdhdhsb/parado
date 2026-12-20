@@ -1,0 +1,31 @@
+#ifndef VEHICLE_CONFIG_H
+#define VEHICLE_CONFIG_H
+
+/* 车辆几何参数（暂定值，长度单位 m，角度单位 deg） */
+#define VEHICLE_WHEELBASE               0.30f
+#define VEHICLE_TRACK_WIDTH             0.20f
+#define VEHICLE_WHEEL_RADIUS            0.06f
+#define VEHICLE_MAX_STEER_ANGLE         30.0f
+
+/* 控制与决策周期 */
+#define CONTROL_THREAD_FREQ_HZ          400U
+#define CONTROL_THREAD_PERIOD_US        2500U
+#define DECISION_THREAD_FREQ_HZ         50U
+
+/* 电机通道与编码器配置 */
+#define VEHICLE_MOTOR_LEFT_PWM_CHANNEL  0U
+#define VEHICLE_MOTOR_RIGHT_PWM_CHANNEL 1U
+#define VEHICLE_MOTOR_LEFT_ENCODER_ID   0U
+#define VEHICLE_MOTOR_RIGHT_ENCODER_ID  1U
+#define VEHICLE_MOTOR_LEFT_ENCODER_DIR  1
+#define VEHICLE_MOTOR_RIGHT_ENCODER_DIR 1
+#define VEHICLE_MOTOR_PWM_MAX           1000U
+
+/* 转向舵机配置，duty 为 0 ~ HAL_PWM_DUTY_MAX 映射下的暂定值 */
+#define VEHICLE_STEER_SERVO_PWM_CHANNEL   2U
+#define VEHICLE_STEER_SERVO_ANGLE_MIN    -30.0f
+#define VEHICLE_STEER_SERVO_ANGLE_MAX     30.0f
+#define VEHICLE_STEER_SERVO_PWM_MIN_DUTY  25U
+#define VEHICLE_STEER_SERVO_PWM_MAX_DUTY  125U
+
+#endif
